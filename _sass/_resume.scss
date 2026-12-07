@@ -3,8 +3,8 @@
   --ink: #17201b;
   --sub: #67736c;
   --line: #e3e8e4;
-  --green: #1b7a4e;
-  --green-soft: #ebf5ef;
+  --green: #{$brand-green};
+  --green-soft: #{$brand-green-soft};
 
   font-family: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   color: var(--ink);

@@ -9,5 +9,5 @@ search: false
 @import "minimal-mistakes"; // main partials
 
 @import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap');   // font
+@import "custom"; // 공통 커스텀 (브랜드 색 정의)
 @import "resume"; // 홈 이력서
-@import "custom"; // 공통 커스텀

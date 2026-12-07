@@ -1,5 +1,7 @@
 /* 사이트 공통 커스텀 스타일 */
-$brand-green: #1b7a4e; // 이력서와 같은 그린
+// 블로그 글 제목(테마 링크색 #2f7d95)과 같은 명도·채도의 그린 — 사이트 제목과 이력서가 함께 사용
+$brand-green: #47815d;
+$brand-green-soft: #eaf3ed;
 
 .masthead .greedy-nav a.site-title {
   color: $brand-green;
