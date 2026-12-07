@@ -15,9 +15,9 @@ docs:
     children:
       - title: "블로그 제작기"
         url: /categories/#blog
-      - title: "게임 제작기 (pygame)"
+      - title: "게임 제작기"
         url: /categories/#pygame
-      - title: "애자일"
+      - title: "개발 방법론"
         url: /categories/#agile
       - title: "수업 정리"
         url: /categories/#class

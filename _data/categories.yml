@@ -1,0 +1,5 @@
+# 카테고리 표시 이름 (key = 글의 categories 값, URL에 쓰이므로 영문 유지)
+blog: "블로그 제작기"
+pygame: "게임 제작기"
+agile: "개발 방법론"
+class: "수업 정리"
