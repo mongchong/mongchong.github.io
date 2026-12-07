@@ -105,7 +105,9 @@ analytics:
 author:
   name: "Eunchong Kim"
   avatar: "/assets/img/resume/avatar.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio: "SW & AI Student building end-to-end machine learning models | Open to AI/ML roles"
+  bio: 'SW & AI Student building end-to-end machine learning models \| Open to AI/ML roles' # '|' must be escaped (bio is rendered as Markdown)
+  location: "Seoul"
+  school: "Sungkonghoe University"
   email: slvrcods22@gmail.com
   links:
     - label: "GitHub"
