@@ -1,12 +1,12 @@
 /* 사이트 공통 커스텀 스타일 */
-// 블로그 글 제목(테마 링크색 #2f7d95)과 같은 명도·채도의 그린 — 사이트 제목과 이력서가 함께 사용
-$brand-green: #47815d;
-$brand-green-soft: #eaf3ed;
+// 브랜드 색 — 사이트 제목과 이력서가 함께 사용
+$brand-color: #6db2c7;
+$brand-color-soft: #eaf5f8;
 
 .masthead .greedy-nav a.site-title {
-  color: $brand-green;
+  color: $brand-color;
 
   &:hover {
-    color: darken($brand-green, 8%);
+    color: darken($brand-color, 8%);
   }
 }
