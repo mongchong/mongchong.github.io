@@ -16,11 +16,11 @@ minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "dirt", "n
 
 # Site Settings
 locale: "ko-KR"
-title: "김은총"
+title: "Eunchong Kim's github.io"
 title_separator: "-"
 subtitle: # site tagline that appears below site title in masthead
 name: "Eunchong Kim"
-description: "AI/ML 엔지니어를 준비하는 김은총의 이력서와 개발 블로그"
+description: "Eunchong Kim's github.io"
 url: "https://mongchong.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: # the subpath of your site, e.g. "/blog"
 repository: "mongchong/mongchong.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -105,7 +105,7 @@ analytics:
 author:
   name: "Eunchong Kim"
   avatar: "/assets/img/resume/avatar.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio: "AI/ML 엔지니어 지망 · 성공회대학교 IT융합자율학부"
+  bio: "SW & AI Student building end-to-end machine learning models | Open to AI/ML roles"
   email: slvrcods22@gmail.com
   links:
     - label: "GitHub"
