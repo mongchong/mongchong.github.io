@@ -1,7 +1,5 @@
 # 상단 메뉴 (모바일에서는 ☰ 버튼으로 열림)
 main:
-  - title: "이력서"
-    url: /
   - title: "카테고리"
     url: /categories/
   - title: "전체 글"
