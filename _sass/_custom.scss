@@ -1,7 +1,7 @@
 /* 사이트 공통 커스텀 스타일 */
 // 브랜드 색 — 사이트 제목과 이력서가 함께 사용
-$brand-color: #6db2c7;
-$brand-color-soft: #eaf5f8;
+$brand-color: #2f7d95; // 테마 링크색(블로그 글 제목)과 동일
+$brand-color-soft: #e8f2f5;
 
 .masthead .greedy-nav a.site-title {
   color: $brand-color;
