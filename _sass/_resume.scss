@@ -1,0 +1,106 @@
+/* 홈(이력서) 전용 스타일 — .resume 안에서만 적용 */
+.resume {
+  --ink: #17201b;
+  --sub: #67736c;
+  --line: #e3e8e4;
+  --green: #1b7a4e;
+  --green-soft: #ebf5ef;
+
+  font-family: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.65;
+  word-break: keep-all;
+  font-variant-numeric: tabular-nums;
+  max-width: 800px;
+  margin: 0 auto;
+
+  h1, h2, h3, .h2 { font-family: inherit; }
+
+  a { color: var(--green); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 30px;
+    align-items: end;
+    padding-bottom: 26px;
+    border-bottom: 2px solid var(--green);
+
+    h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.05; margin: 0; font-weight: 700; }
+    .role { grid-column: 1; margin: 0; font-size: 15px; color: var(--green); font-weight: 600; }
+    .contact {
+      grid-row: 1 / span 2; grid-column: 2; text-align: right;
+      font-size: 13.5px; color: var(--sub); line-height: 1.85;
+      span .ico { stroke: var(--sub); }
+    }
+  }
+
+  .ico {
+    width: 14px; height: 14px; vertical-align: -2px; margin-right: 6px;
+    fill: none; stroke: var(--green); stroke-width: 1.3;
+    stroke-linecap: round; stroke-linejoin: round;
+  }
+
+  .intro { margin: 26px 0 0; font-size: 15.5px; color: #2c3630; }
+
+  section { margin-top: 46px; }
+
+  h2, .h2 {
+    font-size: 17px; margin: 0 0 14px; padding: 0; border: 0;
+    font-weight: 700; color: var(--ink);
+    display: flex; align-items: baseline; gap: 10px;
+    span {
+      order: 2; font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--green); font-weight: 600;
+    }
+  }
+
+  h3 { margin: 0; font-size: 16px; font-weight: 700; }
+
+  .row { display: grid; grid-template-columns: 128px 1fr; gap: 0 24px; padding: 12px 0; }
+  .row + .row { border-top: 1px solid var(--line); }
+  .when { font-size: 13px; color: var(--sub); padding-top: 2px; }
+
+  .what {
+    h3 small { font-weight: 400; color: var(--sub); font-size: 13.5px; margin-left: 6px; }
+    ul { margin: 5px 0 0; padding-left: 16px; }
+    li { margin: 2px 0; color: #2c3630; font-size: 15px; }
+    li::marker { color: var(--green); }
+  }
+
+  .tag {
+    display: inline-block; font-size: 11.5px; padding: 1px 7px; margin-left: 7px;
+    vertical-align: 2px; background: var(--green-soft); color: var(--green);
+    border-radius: 3px; font-weight: 600;
+  }
+  .tag.live { background: var(--green); color: #fff; }
+
+  .skills {
+    display: grid; grid-template-columns: 128px 1fr; gap: 8px 24px;
+    font-size: 14.5px; margin: 0;
+    dt { color: var(--sub); font-size: 13px; padding-top: 1px; font-weight: 400; margin: 0; }
+    dd { margin: 0; }
+  }
+
+  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 0 44px; }
+
+  .plain {
+    list-style: none; margin: 0; padding: 0;
+    li {
+      display: grid; grid-template-columns: 64px 1fr; gap: 12px;
+      padding: 6px 0; margin: 0; font-size: 14.5px; border-top: 1px solid var(--line);
+    }
+    li:first-child { border-top: 0; }
+  }
+
+  footer { margin-top: 52px; font-size: 12px; color: var(--sub); }
+
+  @media (max-width: 680px) {
+    header { grid-template-columns: 1fr; }
+    header .contact { grid-row: auto; grid-column: 1; text-align: left; }
+    .row, .skills { grid-template-columns: 1fr; }
+    .two { grid-template-columns: 1fr; gap: 40px; }
+  }
+}
