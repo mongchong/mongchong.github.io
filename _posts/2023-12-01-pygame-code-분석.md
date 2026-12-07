@@ -13,7 +13,7 @@ sidebar:
     nav: "docs"
 ---
 
-이전 포스팅 :: [1화 물고기-사냥-대작전 프로젝트](https://rltgjqmtkdydwk.github.io/pygame/pygame-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/)
+이전 포스팅 :: [1화 물고기-사냥-대작전 프로젝트](https://mongchong.github.io/pygame/pygame-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/)
 <hr>
 <br/><br/><br/>
 
