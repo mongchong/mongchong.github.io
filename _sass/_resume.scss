@@ -17,21 +17,27 @@
 
   h1, h2, h3, .h2 { font-family: inherit; }
 
-  a { color: var(--green); text-decoration: none; }
+  a { color: var(--green); text-decoration: none; overflow-wrap: anywhere; }
+  .what, .row > *, .skills dd { min-width: 0; }
   a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
   header {
     display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 6px 30px;
+    grid-template-columns: auto 1fr auto;
+    gap: 6px 26px;
     align-items: end;
     padding-bottom: 26px;
     border-bottom: 2px solid var(--green);
 
-    h1 { font-size: 40px; letter-spacing: -0.03em; line-height: 1.05; margin: 0; font-weight: 700; }
-    .role { grid-column: 1; margin: 0; font-size: 15px; color: var(--green); font-weight: 600; }
+    .photo {
+      grid-row: 1 / span 2; grid-column: 1;
+      width: 96px; height: 128px; object-fit: cover; object-position: 50% 15%;
+      border-radius: 4px; margin: 0;
+    }
+    h1 { grid-column: 2; font-size: 40px; letter-spacing: -0.03em; line-height: 1.05; margin: 0; font-weight: 700; }
+    .role { grid-column: 2; margin: 0; font-size: 15px; color: var(--green); font-weight: 600; }
     .contact {
-      grid-row: 1 / span 2; grid-column: 2; text-align: right;
+      grid-row: 1 / span 2; grid-column: 3; text-align: right;
       font-size: 13.5px; color: var(--sub); line-height: 1.85;
       span .ico { stroke: var(--sub); }
     }
@@ -98,8 +104,8 @@
   footer { margin-top: 52px; font-size: 12px; color: var(--sub); }
 
   @media (max-width: 680px) {
-    header { grid-template-columns: 1fr; }
-    header .contact { grid-row: auto; grid-column: 1; text-align: left; }
+    header { grid-template-columns: auto 1fr; }
+    header .contact { grid-row: auto; grid-column: 1 / span 2; text-align: left; margin-top: 10px; }
     .row, .skills { grid-template-columns: 1fr; }
     .two { grid-template-columns: 1fr; gap: 40px; }
   }
