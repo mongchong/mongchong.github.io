@@ -1,14 +1,23 @@
-# main links
+# 상단 메뉴 (모바일에서는 ☰ 버튼으로 열림)
 main:
-  # - title: "Quick-Start Guide"
-  #   url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
-  # - title: "About"
-  #   url: https://mmistakes.github.io/minimal-mistakes/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
-  - title: "Category"
-    url: "/categories/"
+  - title: "이력서"
+    url: /
+  - title: "카테고리"
+    url: /categories/
+  - title: "전체 글"
+    url: /posts/
+  - title: "태그"
+    url: /tags/
+
+# 글 페이지 왼쪽 사이드바 (posts의 sidebar.nav: "docs")
+docs:
+  - title: "카테고리"
+    children:
+      - title: "블로그 제작기"
+        url: /categories/#blog
+      - title: "게임 제작기 (pygame)"
+        url: /categories/#pygame
+      - title: "애자일"
+        url: /categories/#agile
+      - title: "수업 정리"
+        url: /categories/#class
